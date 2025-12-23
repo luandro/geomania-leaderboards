@@ -1,0 +1,7 @@
+name = "geomania-leaderboards"
+compatibility_date = "2025-12-23"
+pages_build_output_dir = "."
+
+[[kv_namespaces]]
+binding = "SCORES"
+id = "ae1ef75a21eb438db160a966b01d1476"
